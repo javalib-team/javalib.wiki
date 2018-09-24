@@ -1,9 +1,14 @@
-- [Introduction](#Introduction)  
-- [Global architecture](#Global)
-  - [JBasics module](#*JBasics*)
-  - [JCode module](#*JCode*)
-  - [Javalib module](#*Javalib*)
-- [Tutorial](#Tutorial)
+- [Introduction](#introduction)  
+- [Global architecture](#global-architecture)
+  - [JBasics module](#jbasics-module)
+  - [JCode module](#jcode-module)
+  - [Javalib module](#javalib-module)
+- [Tutorial](#tutorial)
+  - [Making class names, field signatures and method signatures](#making-class-names-field-signatures-and-method-signatures)
+  - [Getting a class representation from a binary file](#getting-a-class-representation-from-a-binary-file)
+  - [Getting fields and methods from a class](#getting-fields-and-methods-from-a-class)
+  - [A more sophisticated example](#a-more-sophisticated-example)
+  - [Another use case](#another-use-case)
 
 ***
 
