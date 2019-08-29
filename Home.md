@@ -87,14 +87,13 @@ To begin this tutorial, open an *OCaml* toplevel, for instance using
 the *Emacs* **tuareg-mode**.
 
 Three standard libraries *str*, *unix*, *bigarray*, and four specific libraries,
-*extlib*, *zip*, *camomile* and *javalib* must be loaded.
+*extlib*, *zip* and *javalib* must be loaded.
 However, paths to find these three latter librairies must be specified with the
 `#directory` directives first:
 
 ~~~~~ocaml
 #directory "<package_install_path>extlib"
 #directory "<package_install_path>zip"
-#directory "<package_install_path>camomile/library"
 #directory "<package_install_path>javalib"
 (*<package_install_path> is given by command 'ocamlfind printconf'. 
 If it is the same path than standard ocaml library just replace by '+'.*)
@@ -108,7 +107,6 @@ Then load the following libraries in the given order:
 #load "extLib.cma"
 #load "zip.cma"
 #load "bigarray.cma"
-#load "camomileLibrary.cma"
 #load "javalib.cma"
 ~~~~~
 
